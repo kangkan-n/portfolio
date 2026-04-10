@@ -3,9 +3,7 @@ import React from 'react'
 const Skills = () => {
   return (
     <div className='skills'> 
-      <h1>SKILLS</h1>
-
-      <div className="line"></div>
+      <h1>Skills</h1>
       <ul>
         <li>C/C++</li>
         <li>Python</li>
