@@ -27,7 +27,7 @@ const Contact = () => {
         </div>
         <div>
           <h5>TWITTER</h5>
-          <p>@nikhil_kango</p>
+          <p>@nath_kangkan</p>
         </div>
         <div>
           <h5>FACEBOOK</h5>
